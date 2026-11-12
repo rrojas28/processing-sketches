@@ -1,0 +1,13 @@
+size(200,200);
+background(#24ABFC);
+noStroke();
+fill(#36B405);
+rect(0,140,200,20);
+fill(#986300);
+rect(0,160,200,40);
+noFill();
+strokeWeight(7);
+stroke(#FFC608);
+ellipse(40,100,40,40);
+ellipse(100,60,40,40);
+ellipse(160,100,40,40);
