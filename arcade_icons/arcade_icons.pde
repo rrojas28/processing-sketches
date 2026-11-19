@@ -26,5 +26,22 @@ fill(0,0,255);
 ellipse(288,90,12,14);
 ellipse(324,90,12,14);
 // Power-up (bottom-left quarter)
-
+fill(#FF5050);
+circle(75,265,79.6);
+circle(125,265,79.6);
+triangle(40,285,100,350,160,285);
 // My icon (bottom-right quarter)
+fill(#834F00);
+rect(290,300,20,80);
+fill(#A0793F);
+ellipse(300,300,50,20);
+ellipse(300,290,50,20);
+ellipse(300,280,50,20);
+fill(#FF8F17);  //orange
+triangle(240,275,250,255,260,275);
+fill(#FF6117);  //red-orange
+triangle(265,290,300,240,335,290);
+fill(#FF2E17);  //red
+triangle(340,255,350,275,360,255);
+fill(#FFD917);  //yellow
+triangle(285,285,300,260,315,285);
