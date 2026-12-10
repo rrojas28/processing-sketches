@@ -2,17 +2,21 @@
 // A ghost that moves, drawn with variables
 // By: R.R.G
 
-int ghostX = 300;   // the center of the ghost's dome
-int ghostY = 330;
+// Data dictionary
+int ghostX = 50;    // x of the dome's center, in pixels: 50 to 350
+int ghostY = 150;
+int speed = 2;
 
 void setup() {
   size(400, 400);
   noStroke();
+  ghostX = mouseX;    // the ghost follows the mouse
+  ghostY = mouseY;
 }
 void draw() {
   background(0);
-  ghostX = mouseX;    // the ghost follows the mouse
-  ghostY = mouseY;
+  ghostX = min(ghostX+speed, width - 50);   // float right, and stop at the edge
+  ghostY= mouseY;
   // Ghost
   fill(255, 0, 0);
   ellipse(ghostX, ghostY, 100, 100);               // dome
@@ -27,4 +31,5 @@ void draw() {
   fill(0, 0, 255);                          // pupils
   ellipse(ghostX-12, ghostY+10, 12, 14);
   ellipse(ghostX+24, ghostY+10, 12, 14);
+  //println("ghostX is " + ghostX);
 }
