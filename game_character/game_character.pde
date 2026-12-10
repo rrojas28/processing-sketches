@@ -1,6 +1,6 @@
 // game_character.pde
 //the knight, from hollow knight.
-//By: Roman Rojas Gonzalez
+//By: R.R.G
 //Github username rrojas28
 //Inspired by: Hollow knight
 size(400,400);

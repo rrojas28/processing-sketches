@@ -1,6 +1,6 @@
 // arcade_icons.pde
 // Four arcade icons, drawn with shapes
-// By: your name
+// By: R.R.G
 
 size(400, 400);
 background(0);   // black, like an arcade screen
